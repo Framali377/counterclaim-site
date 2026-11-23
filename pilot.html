@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Terms of a three-month pilot of the Red Sea Claims Ledger.">
+<title>Pilot: Red Sea Claims Ledger</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap"><a class="wordmark" href="index.html">Red Sea Claims Ledger</a><nav class="nav" aria-label="Main"><a href="index.html#chart">Data</a><a href="index.html#episodes" class=hide-s>Episodes</a><a href="index.html#method" class=hide-s>Method</a><a href="index.html#downloads">Downloads</a><a href="pilot.html" aria-current=page>Pilot</a></nav></div></header>
+<main class="wrap">
+<div class="intro">
+<h1>Pilot: three months of the Red Sea Claims Ledger</h1>
+<p class="lede">For analysts, insurers and security teams who need to know who claimed an attack in the Red Sea or
+the Gulf of Aden, and who confirmed or denied it, as structured data rather than as news.</p>
+</div>
+
+<section>
+<h2>Terms</h2>
+<table class="spec">
+<tr><th>Price</th><td>€1,200 for three months, paid in advance</td></tr>
+<tr><th>Use</th><td>Internal use by your team. Redistribution and use in AI systems need a data licence.</td></tr>
+<tr><th>History</th><td>The full ledger from 20 Jul 2026: today 72 statements on 38 episodes,
+as CSV and JSON</td></tr>
+<tr><th>Updates</th><td>Every Monday by 12:00 CET, with history; maximum delay seven days</td></tr>
+<tr><th>Weekly brief</th><td>One page: what was claimed, what was confirmed, by whom
+(<a href="data/weekly-brief-2026-10-19.md">sample</a>)</td></tr>
+<tr><th>Call</th><td>20 minutes each week to adjust coverage to your work</td></tr>
+<tr><th>Accuracy</th><td>Measured monthly on a random sample reviewed by a person; today not yet measured (n = 0 reviewed sample rows)</td></tr>
+<tr><th>Contact</th><td>Contact address to be added.</td></tr>
+</table>
+
+</section>
+
+<section>
+<h2>One row of the data</h2>
+<p class="section-note">An illustrative example. Field names and every possible value are in the
+<a href="data/data-dictionary.md">data dictionary</a>.</p>
+<table class="spec">
+<tr><th>Speaker</th><td>Houthi military spokesperson</td></tr>
+<tr><th>Statement</th><td>Claims a ballistic missile attack on a Saudi tanker in the Gulf of Aden</td></tr>
+<tr><th>Reported by</th><td>The document and its link, original or wire republication</td></tr>
+<tr><th>Third parties</th><td>UKMTO reports an explosion near an unnamed tanker the same day</td></tr>
+<tr><th>Happened?</th><td><span class="status g-partial"><span class="sq"></span>Partially corroborated</span> <span class="muted">(a description of the
+responses, not a verdict)</span></td></tr>
+<tr><th>Verification</th><td><span class="lv lv-machine">Machine-verified</span></td></tr>
+</table>
+</section>
+
+<section>
+<h2>How rows are checked</h2>
+<ol class="method">
+<li>Every factual field is backed by a sentence copied from the source, and code checks that the sentence is
+there and that numbers, places and dates match.</li>
+<li>An independent AI reviewer rebuilds each statement from the source without seeing the row.</li>
+<li>Two AI arbiters on different models must agree. Rows they cannot settle stay draft and are delivered as draft,
+not hidden.</li>
+<li>Corrections create a new revision with the source sentence; earlier versions are kept.</li>
+</ol>
+</section>
+
+<section>
+<h2>Coverage and limits</h2>
+<ol class="method">
+<li>Sources: Houthi, Saudi, Yemeni government and coalition statements; UKMTO and JMIC; maritime security firms;
+wires and regional press in Arabic and English.</li>
+<li>Thin coverage: no official STC source; Eritrea, Djibouti, Somalia, China, Russia and India.</li>
+<li>Not real time and not a complete event database: a ledger of claims and responses.</li>
+</ol>
+<p>Browse the <a href="index.html">public ledger</a> or download the
+<a href="data/red-sea-claims-ledger.csv">sample CSV</a> (34 KB).</p>
+</section>
+</main>
+<footer class="site"><div class="wrap">
+<p>Red Sea Claims Ledger, version 2026-11-23. A working name of the Counterclaim project. Contact address to be added.</p>
+<p>Data licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener">CC BY-NC 4.0</a>.
+Commercial use, redistribution and use in AI systems need a data licence. Full source texts stay with their
+publishers; this site holds facts, links and quotes of at most 200 characters.</p>
+</div></footer>
+</body>
+</html>
