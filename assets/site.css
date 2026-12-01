@@ -187,6 +187,13 @@ ol.method li b { color: var(--ink); }
 .spec tr:first-child th, .spec tr:first-child td { border-top: 1px solid var(--ink); }
 .button { display: inline-block; font: 600 14.5px/1 var(--sans); padding: 10px 14px; border-radius: 2px; background: var(--ink); color: var(--bg); text-decoration: none; }
 
+.small { font-size: 13.5px; }
+.scroll-x { overflow-x: auto; max-width: 760px; margin: 0 0 10px; }
+.data.states { margin: 0; }
+.data.states th, .data.states td { white-space: normal; }
+.data.states tbody th { width: 1%; white-space: nowrap; }
+.data.states .status { white-space: normal; }
+
 footer.site { margin-top: 56px; border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 13.5px; color: var(--muted); }
 footer.site p { margin: 0 0 4px; max-width: none; }
 

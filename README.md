@@ -5,6 +5,7 @@ interceptions and control of the coast around the Red Sea and the Gulf of Aden, 
 confirmed or denied them.
 
 - `index.html`: the public ledger
+- `findings.html`: claims against confirmations, with three episodes end to end
 - `pilot.html`: terms of the three-month pilot
 - `data/`: sample files (CSV, JSON, data dictionary, sample weekly brief)
 
