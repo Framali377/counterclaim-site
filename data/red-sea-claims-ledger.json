@@ -1,11 +1,11 @@
 {
  "meta": {
   "dataset": "Red Sea Claims Ledger",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "rows": 550,
   "verification_levels": {
-   "draft": 442,
-   "machine_verified": 108
+   "draft": 345,
+   "machine_verified": 205
   },
   "accuracy": "not yet measured (n = 0)",
   "data_dictionary": "data-dictionary.md"
@@ -112,7 +112,7 @@
    "target_category": "merchant_vessel",
    "vessel": "Unity Explorer; Number 9",
    "vessel_link": "explicit",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "no connection to the state of Israel",
    "quote_lang": "en",
@@ -125,7 +125,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0089",
@@ -344,7 +344,7 @@
    "target_category": "merchant_vessel",
    "vessel": "",
    "vessel_link": "inferred",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "are fully enabled by Iran",
    "quote_lang": "en",
@@ -357,7 +357,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0092",
@@ -444,7 +444,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0095",
@@ -518,7 +518,7 @@
    "target_category": "shipping_in_general",
    "vessel": "",
    "vessel_link": "inferred",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "all ships in the Red Sea bound for Israeli ports, regardless of their nationality, will become a target for our armed forces",
    "quote_lang": "en",
@@ -531,7 +531,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0098",
@@ -908,7 +908,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0111",
@@ -937,7 +937,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0112",
@@ -1198,7 +1198,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0121",
@@ -1227,7 +1227,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0122",
@@ -1546,7 +1546,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0133",
@@ -1575,7 +1575,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0136",
@@ -1707,7 +1707,7 @@
    "target_category": "merchant_vessel",
    "vessel": "Swan Atlantic",
    "vessel_link": "explicit",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "ballistic_missile",
    "quote": "was attacked by a one-way attack drone and an anti-ship ballistic missile launched from Houthi-controlled areas in Yemen",
    "quote_lang": "en",
@@ -1720,7 +1720,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0139",
@@ -1730,13 +1730,13 @@
    "speaker": "Oystein Elgan, CEO of Inventor Chemical Tankers",
    "speaker_actor": "inventor-chemical-tankers",
    "speaker_bloc": "independent",
-   "statement_type": "denial",
-   "modality": "denied",
-   "summary_en": "Says the company has no Israeli ties and that the Swan Atlantic's systems were operating normally.",
+   "statement_type": "damage_report",
+   "modality": "asserted",
+   "summary_en": "Says the Swan Atlantic's systems were operating normally although its water tank was damaged in the attack, and that the company has no Israeli ties.",
    "target_category": "merchant_vessel",
    "vessel": "Swan Atlantic",
    "vessel_link": "explicit",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "Inventor Chemical Tankers has no Israeli ties",
    "quote_lang": "en",
@@ -1749,7 +1749,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0140",
@@ -1778,7 +1778,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0141",
@@ -1823,7 +1823,7 @@
    "target_category": "merchant_vessel",
    "vessel": "MV Clara",
    "vessel_link": "explicit",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "reported an explosion in the water nearby",
    "quote_lang": "en",
@@ -1836,7 +1836,7 @@
    "occurrence_status": "partially_corroborated",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0143",
@@ -1865,7 +1865,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0144",
@@ -1952,7 +1952,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "denied",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0147",
@@ -1981,7 +1981,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "denied",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0148",
@@ -2010,7 +2010,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "denied",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0149",
@@ -2068,7 +2068,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "denied",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0151",
@@ -2108,11 +2108,11 @@
    "speaker_actor": "india-government",
    "speaker_bloc": "india",
    "statement_type": "incident_report",
-   "modality": "asserted",
+   "modality": "attributed",
    "summary_en": "Clarifies that Sai Baba is not Indian-flagged but flies the flag of Gabon.",
    "target_category": "merchant_vessel",
    "vessel": "MV Sai Baba",
-   "vessel_link": "inferred",
+   "vessel_link": "explicit",
    "sea_area": "southern_red_sea",
    "means": "aerial_drone",
    "quote": "",
@@ -2184,7 +2184,7 @@
    "occurrence_status": "",
    "attribution_status": "unconfirmed",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0155",
@@ -2242,7 +2242,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0157",
@@ -2287,7 +2287,7 @@
    "target_category": "shipping_in_general",
    "vessel": "",
    "vessel_link": "inferred",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "every reason to believe that these attacks, while launched by the Houthis in Yemen, are fully enabled by Iran",
    "quote_lang": "en",
@@ -2300,7 +2300,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0159",
@@ -2397,7 +2397,7 @@
    "speaker": "US Central Command",
    "speaker_actor": "centcom",
    "speaker_bloc": "us_uk",
-   "statement_type": "attack_claim",
+   "statement_type": "incident_report",
    "modality": "asserted",
    "summary_en": "Says the Singapore-flagged Maersk Hangzhou reported being struck by a missile while transiting the Southern Red Sea at about 8:30 p.m. local time.",
    "target_category": "merchant_vessel",
@@ -2416,7 +2416,7 @@
    "occurrence_status": "",
    "attribution_status": "",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0163",
@@ -2445,7 +2445,7 @@
    "occurrence_status": "",
    "attribution_status": "",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0164",
@@ -2532,7 +2532,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0167",
@@ -2606,7 +2606,7 @@
    "target_category": "shipping_in_general",
    "vessel": "",
    "vessel_link": "inferred",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "it has been decided that all transits through the area will be postponed for the next 48 hours",
    "quote_lang": "en",
@@ -2619,7 +2619,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0170",
@@ -2648,7 +2648,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0171",
@@ -2677,7 +2677,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0172",
@@ -2706,7 +2706,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0173",
@@ -2742,12 +2742,12 @@
    "episode_id": "EH-0040",
    "date_event": "unknown",
    "date_published": "2023-11-20",
-   "speaker": "Sana'a Center for Strategic Studies",
-   "speaker_actor": "sanaa-center",
+   "speaker": "Pentagon",
+   "speaker_actor": "us-dod",
    "speaker_bloc": "independent",
    "statement_type": "interception_claim",
-   "modality": "anonymous",
-   "summary_en": "Reports that the Pentagon said USS Carney intercepted four Houthi missiles and drones in the Red Sea that could have been targeting Israel, and that Houthi prime minister bin Habtour took responsibility.",
+   "modality": "asserted",
+   "summary_en": "Says USS Carney intercepted four Houthi missiles and drones in the Red Sea that, based on their trajectory, could have been targeting Israel.",
    "target_category": "naval_vessel",
    "vessel": "USS Carney",
    "vessel_link": "explicit",
@@ -2909,7 +2909,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0181",
@@ -3054,7 +3054,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0186",
@@ -3170,7 +3170,7 @@
    "occurrence_status": "partially_corroborated",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0190",
@@ -3286,7 +3286,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0193",
@@ -3315,7 +3315,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0194",
@@ -3344,7 +3344,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0195",
@@ -3431,7 +3431,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0199",
@@ -3460,7 +3460,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "corroborated",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0200",
@@ -3651,7 +3651,7 @@
    "vessel": "Galaxy Leader",
    "vessel_link": "explicit",
    "sea_area": "unknown",
-   "means": "boarding",
+   "means": "",
    "quote": "we call for the immediate, and unconditional, release of the ship and its crew.",
    "quote_lang": "en",
    "quote_en": "we call for the immediate, and unconditional, release of the ship and its crew.",
@@ -3663,7 +3663,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "corroborated",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0207",
@@ -3692,7 +3692,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "corroborated",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0208",
@@ -3808,7 +3808,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "corroborated",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0212",
@@ -3895,7 +3895,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "contradicted",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0215",
@@ -3953,7 +3953,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "contradicted",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0217",
@@ -4040,7 +4040,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "contradicted",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0220",
@@ -4214,7 +4214,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "corroborated",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0226",
@@ -4578,7 +4578,7 @@
    "target_category": "coastal_position",
    "vessel": "",
    "vessel_link": "",
-   "sea_area": "unknown",
+   "sea_area": "yemen_red_sea_coast",
    "means": "unknown",
    "quote": "particular care was taken to minimise any risks to civilians",
    "quote_lang": "en",
@@ -4852,7 +4852,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "unconfirmed",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0247",
@@ -4968,7 +4968,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0251",
@@ -5026,7 +5026,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0253",
@@ -5084,7 +5084,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0255",
@@ -5374,7 +5374,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0264",
@@ -5403,7 +5403,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0265",
@@ -5432,7 +5432,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0266",
@@ -5587,8 +5587,8 @@
    "speaker": "UK Ministry of Defence",
    "speaker_actor": "uk-mod",
    "speaker_bloc": "us_uk",
-   "statement_type": "attack_claim",
-   "modality": "claimed_responsibility",
+   "statement_type": "diplomatic_position",
+   "modality": "asserted",
    "summary_en": "Says the UK conducted further strikes on Houthi targets, which it says were being used to enable attacks on international shipping in the Red Sea.",
    "target_category": "shipping_in_general",
    "vessel": "",
@@ -5693,7 +5693,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0274",
@@ -5925,7 +5925,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "corroborated",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0282",
@@ -6017,8 +6017,8 @@
   {
    "claim_id": "RS-0285",
    "episode_id": "EH-0066",
-   "date_event": "2024-12-02",
-   "date_published": "2025-01-09",
+   "date_event": "unknown",
+   "date_published": "unknown",
    "speaker": "Marshall Islands registry (IRI)",
    "speaker_actor": "marshall-islands-registry",
    "speaker_bloc": "independent",
@@ -6215,7 +6215,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0292",
@@ -6244,7 +6244,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0293",
@@ -6389,7 +6389,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0298",
@@ -6592,7 +6592,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0305",
@@ -6869,7 +6869,7 @@
    "target_category": "merchant_vessel",
    "vessel": "Pollux",
    "vessel_link": "explicit",
-   "sea_area": "southern_red_sea",
+   "sea_area": "unknown",
    "means": "",
    "quote": "",
    "quote_lang": "en",
@@ -6882,7 +6882,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "corroborated",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0317",
@@ -7085,7 +7085,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0324",
@@ -7433,7 +7433,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0361",
@@ -7549,7 +7549,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0338",
@@ -7665,7 +7665,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0363",
@@ -7781,7 +7781,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0345",
@@ -7810,7 +7810,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0346",
@@ -8361,7 +8361,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0370",
@@ -8680,7 +8680,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "claimed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0379",
@@ -8883,7 +8883,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0384",
@@ -8999,7 +8999,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0387",
@@ -9086,7 +9086,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0390",
@@ -9434,7 +9434,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0478",
@@ -9463,7 +9463,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0400",
@@ -9672,7 +9672,7 @@
    "claim_id": "RS-0404",
    "episode_id": "EH-0101",
    "date_event": "2024-03-20",
-   "date_published": "2024-03-20",
+   "date_published": "unknown",
    "speaker": "EUNAVFOR Aspides",
    "speaker_actor": "aspides",
    "speaker_bloc": "eu",
@@ -9682,7 +9682,7 @@
    "target_category": "shipping_in_general",
    "vessel": "",
    "vessel_link": "",
-   "sea_area": "unknown",
+   "sea_area": "southern_red_sea",
    "means": "aerial_drone",
    "quote": "On March 20, while conducting close protection under EUNAVFOR ASPIDES in Red Sea, the embarked helicopter of a French destroyer shot down a Houthi UAV threatening the commercial navigation.",
    "quote_lang": "en",
@@ -9840,7 +9840,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "claimed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0410",
@@ -9869,7 +9869,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "claimed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0411",
@@ -9956,7 +9956,7 @@
    "occurrence_status": "denied",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0413",
@@ -10623,7 +10623,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0431",
@@ -11145,7 +11145,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "corroborated",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0446",
@@ -11754,7 +11754,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "unconfirmed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0498",
@@ -11957,7 +11957,7 @@
    "occurrence_status": "contradicted",
    "attribution_status": "claimed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0504",
@@ -11986,7 +11986,7 @@
    "occurrence_status": "contradicted",
    "attribution_status": "claimed",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0537",
@@ -12479,7 +12479,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0509",
@@ -12595,7 +12595,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "",
    "outcome_status": "confirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0513",
@@ -12943,7 +12943,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0524",
@@ -13030,7 +13030,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0527",
@@ -13059,7 +13059,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0528",
@@ -13117,7 +13117,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0530",
@@ -13146,7 +13146,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0531",
@@ -13175,7 +13175,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "confirmed_by_target",
    "outcome_status": "",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0544",
@@ -13407,7 +13407,7 @@
    "occurrence_status": "denied",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0545",
@@ -13465,7 +13465,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "unconfirmed",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0547",
@@ -13494,7 +13494,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0548",
@@ -13726,7 +13726,7 @@
    "occurrence_status": "confirmed_by_target",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0556",
@@ -13755,7 +13755,7 @@
    "occurrence_status": "",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0557",
@@ -13771,7 +13771,7 @@
    "target_category": "shipping_in_general",
    "vessel": "",
    "vessel_link": "",
-   "sea_area": "other",
+   "sea_area": "unknown",
    "means": "unknown",
    "quote": "",
    "quote_lang": "",
@@ -13784,7 +13784,7 @@
    "occurrence_status": "not_applicable",
    "attribution_status": "not_applicable",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0558",
@@ -13796,7 +13796,7 @@
    "speaker_bloc": "houthi",
    "statement_type": "attack_claim",
    "modality": "claimed_responsibility",
-   "summary_en": "Claims to have targeted several Saudi sites, including a vital site in Jizan and the Khamis Mushait airbase.",
+   "summary_en": "Claims to have targeted several Saudi sites, including a vital site in Jizan.",
    "target_category": "unknown",
    "vessel": "",
    "vessel_link": "",
@@ -13813,7 +13813,7 @@
    "occurrence_status": "unconfirmed",
    "attribution_status": "claimed",
    "outcome_status": "not_stated",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0559",
@@ -14292,7 +14292,7 @@
    "summary_en": "Reports an incident; vessel and crew safe, no environmental damage",
    "target_category": "merchant_vessel",
    "vessel": "",
-   "vessel_link": "",
+   "vessel_link": "inferred",
    "sea_area": "southern_red_sea",
    "means": "",
    "quote": "",
@@ -14306,7 +14306,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "claimed",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0018",
@@ -14321,7 +14321,7 @@
    "summary_en": "Reports that the attempted attack does not appear to have hit the tanker",
    "target_category": "merchant_vessel",
    "vessel": "NCC Ghazal",
-   "vessel_link": "explicit",
+   "vessel_link": "inferred",
    "sea_area": "unknown",
    "means": "",
    "quote": "",
@@ -14335,7 +14335,7 @@
    "occurrence_status": "corroborated",
    "attribution_status": "claimed",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0019",
@@ -14371,15 +14371,15 @@
    "episode_id": "EP-009",
    "date_event": "2026-08-04",
    "date_published": "2026-08-05",
-   "speaker": "Maj. Gen. Sadiq Dwaid, spokesperson for the National Resistance Forces",
-   "speaker_actor": "",
+   "speaker": "Yemeni government",
+   "speaker_actor": "presidential-leadership-council",
    "speaker_bloc": "yemen_government",
    "statement_type": "attack_claim",
    "modality": "asserted",
    "summary_en": "Says the vessel was attacked by the Houthis",
    "target_category": "merchant_vessel",
    "vessel": "Faize Noore Oliya",
-   "vessel_link": "explicit",
+   "vessel_link": "",
    "sea_area": "southern_red_sea",
    "means": "",
    "quote": "",
@@ -14521,10 +14521,10 @@
    "speaker_bloc": "unattributed",
    "statement_type": "casualty_report",
    "modality": "attributed",
-   "summary_en": "Yemeni sources say four crew members were killed in a suspected Houthi attack on a small cargo vessel in the Bab el-Mandeb strait, naming two Pakistanis and one Indonesian",
+   "summary_en": "A small cargo ship was attacked in the Bab el-Mandeb strait; three crew killed",
    "target_category": "merchant_vessel",
    "vessel": "Tihamah",
-   "vessel_link": "explicit",
+   "vessel_link": "",
    "sea_area": "bab_el_mandeb",
    "means": "",
    "quote": "",
@@ -14553,7 +14553,7 @@
    "summary_en": "Accuses the Houthis of a double-tap strike on the cargo vessel Tihamah in the Bab al-Mandeb strait and says at least six people were killed and 10 wounded",
    "target_category": "merchant_vessel",
    "vessel": "Tihamah",
-   "vessel_link": "explicit",
+   "vessel_link": "inferred",
    "sea_area": "bab_el_mandeb",
    "means": "",
    "quote": "",
@@ -14567,7 +14567,7 @@
    "occurrence_status": "partially_corroborated",
    "attribution_status": "unconfirmed",
    "outcome_status": "contradicted",
-   "verification_level": "draft"
+   "verification_level": "machine_verified"
   },
   {
    "claim_id": "RS-0028",
